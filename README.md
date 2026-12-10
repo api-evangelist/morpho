@@ -72,7 +72,7 @@ Morpho is an open DeFi credit network enabling permissionless lending and borrow
 
 Everything profiled for Morpho is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/morpho/](https://apis.io/providers/morpho/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (8)
 
 - [Morpho Markets API](https://apis.io/apis/morpho/markets-api/) — GraphQL queries for Morpho Blue lending markets — retrieve market parameters (loan asset, collateral asset, LLTV, oracle, IRM), real-time state metrics…
 - [Morpho Vaults API](https://apis.io/apis/morpho/vaults-api/) — GraphQL queries for Morpho Vaults (MetaMorpho V1 and V2) — discover vault addresses, symbols, and assets; retrieve total deposits, liquidity, share price,…
@@ -81,6 +81,7 @@ Everything profiled for Morpho is published on APIs.io rather than in this repos
 - [Morpho Rewards API](https://apis.io/apis/morpho/rewards-api/) — GraphQL queries for Morpho rewards and incentive campaigns — retrieve supply and borrow reward APRs per asset, campaign details, and user-level reward…
 - [Morpho Public Allocator API](https://apis.io/apis/morpho/public-allocator-api/) — GraphQL queries for the Morpho Public Allocator — retrieve allocator addresses and configurations, query total reallocatable liquidity and market available…
 - [Morpho Historical Data API](https://apis.io/apis/morpho/historical-api/) — GraphQL time-series queries for historical market and vault state — query historicalState on markets or vaults with configurable startTimestamp,…
+- [Morpho API](https://apis.io/apis/morpho/morpho-api/) — Morpho API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-10); not the provider's own document.
 
 ### Published properties
 
@@ -98,10 +99,34 @@ Model Context Protocol servers that expose the API to agents.
 
 - [morpho](https://apis.io/servers/morpho/morpho/)
 
-#### Security (1)
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV0BlueMarketsMarketselectorResponse](https://apis.io/schemas/morpho/morpho-get-v0-blue-markets-marketselector-response/)
+- [GetV0BlueMarketsResponse](https://apis.io/schemas/morpho/morpho-get-v0-blue-markets-response/)
+- [GetV0BlueMarkets10Xfff1970C0Ffae288764186Fbb38A9171A17E98676](https://apis.io/schemas/morpho/morpho-get-v0-blue-markets10-xfff1970-c0-ffae288764186-fbb38-a9171-a17-e98676/)
+- [GetV0TokensTokenselectorResponse](https://apis.io/schemas/morpho/morpho-get-v0-tokens-tokenselector-response/)
+- [PostV0ActionsVaultsV2VaultselectorDepositRequest](https://apis.io/schemas/morpho/morpho-post-v0-actions-vaults-v2-vaultselector-deposit-request/)
+- [PostV0ActionsVaultsV2VaultselectorDepositResponse](https://apis.io/schemas/morpho/morpho-post-v0-actions-vaults-v2-vaultselector-deposit-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Morpho Context](https://apis.io/jsonld/morpho/morpho-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Morpho API Rules](https://apis.io/rules/morpho/morpho-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Morpho Authentication](https://apis.io/security/morpho/morpho-authentication/)
 - [Morpho Domain Security](https://apis.io/security/morpho/morpho-domain-security/)
 
 #### Plans and pricing (1)
@@ -126,25 +151,31 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.morpho.org/)
+- [Website](https://morpho.org/)
 - [Documentation](https://docs.morpho.org/)
+- [Getting started](https://docs.morpho.org/developers/agents/mcp)
+- [API reference](https://docs.morpho.org/api/)
 - [Support](https://help.morpho.org/)
+- [Changelog](https://docs.morpho.org/developers/api/changelog/)
 - [Blog](https://morpho.org/blog/)
+- [Security](https://morpho.org/blog/category/security)
+- [Terms of service](https://morpho.org/legal-notice)
+- [Privacy policy](https://morpho.org/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 24.3** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 25.8** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.3 |
-| Contract quality | 39.4 |
+| Discoverability | 80.0 |
+| Contract quality | 45.1 |
 | Contract governance | 0.0 |
-| Operational transparency | 13.2 |
+| Operational transparency | 16.7 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 22.2** — agent-aware
+**Agent readiness 23.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -169,8 +200,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | half (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/morpho/](https://apis.io/providers/morpho/).
 
