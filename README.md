@@ -72,7 +72,7 @@ Morpho is an open DeFi credit network enabling permissionless lending and borrow
 
 Everything profiled for Morpho is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/morpho/](https://apis.io/providers/morpho/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (24)
 
 - [Morpho Markets API](https://apis.io/apis/morpho/markets-api/) — GraphQL queries for Morpho Blue lending markets — retrieve market parameters (loan asset, collateral asset, LLTV, oracle, IRM), real-time state metrics…
 - [Morpho Vaults API](https://apis.io/apis/morpho/vaults-api/) — GraphQL queries for Morpho Vaults (MetaMorpho V1 and V2) — discover vault addresses, symbols, and assets; retrieve total deposits, liquidity, share price,…
@@ -81,7 +81,23 @@ Everything profiled for Morpho is published on APIs.io rather than in this repos
 - [Morpho Rewards API](https://apis.io/apis/morpho/rewards-api/) — GraphQL queries for Morpho rewards and incentive campaigns — retrieve supply and borrow reward APRs per asset, campaign details, and user-level reward…
 - [Morpho Public Allocator API](https://apis.io/apis/morpho/public-allocator-api/) — GraphQL queries for the Morpho Public Allocator — retrieve allocator addresses and configurations, query total reallocatable liquidity and market available…
 - [Morpho Historical Data API](https://apis.io/apis/morpho/historical-api/) — GraphQL time-series queries for historical market and vault state — query historicalState on markets or vaults with configurable startTimestamp,…
-- [Morpho API](https://apis.io/apis/morpho/morpho-api/) — Morpho API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-10); not the provider's own document.
+- [Morpho Actions API](https://apis.io/apis/morpho/morpho-actions-api/) — The Actions API from Morpho, for actions.
+- [Morpho Blocks API](https://apis.io/apis/morpho/morpho-blocks-api/) — The Blocks API from Morpho, for blocks.
+- [Morpho Blue API](https://apis.io/apis/morpho/morpho-blue-api/) — The Blue API from Morpho, for blue.
+- [Morpho Books API](https://apis.io/apis/morpho/morpho-books-api/) — A book is the set of takeable offers for a single market, split into bid and ask sides; each market has exactly one book. A takeable offer is an offer that…
+- [Morpho Chains API](https://apis.io/apis/morpho/morpho-chains-api/) — The Chains API from Morpho, for chains.
+- [Morpho Curators API](https://apis.io/apis/morpho/morpho-curators-api/) — The Curators API from Morpho, for curators.
+- [Morpho Markets API](https://apis.io/apis/morpho/morpho-markets-api/) — A **Midnight market** defines a fixed-rate lending venue: one loan token, one maturity timestamp, optional entry/liquidator gates, and a sorted collateral…
+- [Morpho Mempool API](https://apis.io/apis/morpho/morpho-mempool-api/) — Endpoints for validating mempool submissions before they are indexed and reading the rules used to accept offers.
+- [Morpho Midnight API](https://apis.io/apis/morpho/morpho-midnight-api/) — The Midnight API from Morpho, for midnight.
+- [Morpho Offer Groups API](https://apis.io/apis/morpho/morpho-offer-groups-api/) — Offer groups for a user, filtered by lifecycle. ### Response The `statuses` query accepts `scheduled`, `active`, `filled`, `expired`, and `cancelled` with…
+- [Morpho Oracles API](https://apis.io/apis/morpho/morpho-oracles-api/) — The Oracles API from Morpho, for oracles.
+- [Morpho Positions API](https://apis.io/apis/morpho/morpho-positions-api/) — A **Midnight position** is a user's current state on a given market: credit, debt, pending fee, loss factor, collateral balances, and — when available —…
+- [Morpho Token API](https://apis.io/apis/morpho/morpho-token-api/) — The Token API from Morpho, for token.
+- [Morpho Tokens API](https://apis.io/apis/morpho/morpho-tokens-api/) — The Tokens API from Morpho, for tokens.
+- [Morpho Transactions API](https://apis.io/apis/morpho/morpho-transactions-api/) — A **Midnight transaction** item is one economic action that changed a market or account. One onchain transaction can appear as multiple API items when it…
+- [Morpho Vaults V1 API](https://apis.io/apis/morpho/morpho-vaults-v1-api/) — The Vaults V1 API from Morpho, for vaults v1.
+- [Morpho Vaults V2 API](https://apis.io/apis/morpho/morpho-vaults-v2-api/) — The Vaults V2 API from Morpho, for vaults v2.
 
 ### Published properties
 
@@ -99,7 +115,13 @@ Model Context Protocol servers that expose the API to agents.
 
 - [morpho](https://apis.io/servers/morpho/morpho/)
 
-#### JSON Schema (6)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Morpho Agentic Access](https://apis.io/agentic-access/morpho/morpho-agentic-access/)
+
+#### JSON Schema (12)
 
 The data models the API reads and writes.
 
@@ -107,8 +129,14 @@ The data models the API reads and writes.
 - [GetV0BlueMarketsResponse](https://apis.io/schemas/morpho/morpho-get-v0-blue-markets-response/)
 - [GetV0BlueMarkets10Xfff1970C0Ffae288764186Fbb38A9171A17E98676](https://apis.io/schemas/morpho/morpho-get-v0-blue-markets10-xfff1970-c0-ffae288764186-fbb38-a9171-a17-e98676/)
 - [GetV0TokensTokenselectorResponse](https://apis.io/schemas/morpho/morpho-get-v0-tokens-tokenselector-response/)
+- [OfferGroupsByGroupResponse](https://apis.io/schemas/morpho/morpho-offer-groups-by-group-response/)
+- [OfferGroupsResponse](https://apis.io/schemas/morpho/morpho-offer-groups-response/)
 - [PostV0ActionsVaultsV2VaultselectorDepositRequest](https://apis.io/schemas/morpho/morpho-post-v0-actions-vaults-v2-vaultselector-deposit-request/)
 - [PostV0ActionsVaultsV2VaultselectorDepositResponse](https://apis.io/schemas/morpho/morpho-post-v0-actions-vaults-v2-vaultselector-deposit-response/)
+- [VaultV2AllocationsResponse](https://apis.io/schemas/morpho/morpho-vault-v2-allocations-response/)
+- [VaultV2CapsHistoryResponse](https://apis.io/schemas/morpho/morpho-vault-v2-caps-history-response/)
+- [VaultV2PendingGovernanceActionsResponse](https://apis.io/schemas/morpho/morpho-vault-v2-pending-governance-actions-response/)
+- [VaultV2RootResponse](https://apis.io/schemas/morpho/morpho-vault-v2-root-response/)
 
 #### JSON-LD (1)
 
